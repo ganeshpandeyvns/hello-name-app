@@ -1,0 +1,31 @@
+name: HelloNameApp
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: "15.0"
+settings:
+  base:
+    SWIFT_VERSION: 5.0
+    DEVELOPMENT_TEAM: ""
+    CODE_SIGN_STYLE: Automatic
+    PRODUCT_BUNDLE_IDENTIFIER: com.example.hellonameapp
+    CURRENT_PROJECT_VERSION: 1
+    MARKETING_VERSION: 1.0
+packages: {}
+targets:
+  HelloNameApp:
+    type: application
+    platform: iOS
+    sources:
+      - path: .
+    settings:
+      base:
+        INFOPLIST_KEY_CFBundleDisplayName: Hello Name
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_NSAppTransportSecurity_NSAllowsArbitraryLoads: YES
+    info:
+      path: Info.plist
+      properties:
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        UILaunchStoryboardName: ""
